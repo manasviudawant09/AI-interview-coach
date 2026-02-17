@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Interview Coach</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+<header>
+    <h1>AI Powered Interview Coach</h1>
+    <nav>
+        <a href="{{ url_for('login') }}">Login</a>
+        <a href="{{ url_for('register') }}">Register</a>
+         <a href="#">About</a>
+
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Your Personal AI Interview Trainer.</h2>
+    <p>
+        Sharpen your interview skills with smart AI practice, 
+        personalized feedback, and continuous progress tracking.
+    </p>
+    <a href="{{ url_for('register') }}" class="btn primary">Start Practicing</a>
+</section>
+
+<section class="features">
+    <div class="card">
+        <h3>🎯 Role-Based Questions</h3>
+        <p>AI generates interview questions based on your role, field, and experience.</p>
+    </div>
+
+    <div class="card">
+        <h3>⚡ Instant Evaluation</h3>
+        <p>Your answers are analyzed instantly with AI-powered scoring.</p>
+    </div>
+
+    <div class="card">
+        <h3>💡 Smart Feedback</h3>
+        <p>Get detailed feedback, suggestions, and improvement tips.</p>
+    </div>
+
+    <div class="card">
+        <h3>📊 Progress Tracking</h3>
+        <p>Track your interview performance and improvement over time.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 AI Interview Coach. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+                                                    

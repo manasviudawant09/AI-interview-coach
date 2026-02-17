@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register | AI Interview Coach</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body class="auth-body">
+
+<div class="auth-container">
+    <h2>Create Account</h2>
+    <p>Start preparing with AI-powered interviews</p>
+
+    <form action="/register" method="POST">
+    <input type="text" name="full_name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+
+    <select name="field" required>
+        <option value="">Select Interview Field</option>
+        <option>Software Developer</option>
+        <option>Data Scientist</option>
+        <option>UI/UX Designer</option>
+        <option>Marketing</option>
+        <option>HR</option>
+    </select>
+
+    <button type="submit" class="btn primary">Register</button>
+</form>
+
+    <p class="auth-link">
+        Already have an account? <a href="{{ url_for('login') }}">Login</a>
+
+    </p>
+</div>
+
+</body>
+</html>
+                               

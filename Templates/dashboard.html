@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | AI Interview Coach</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .dashboard-container {
+            padding: 40px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .stat-card h3 {
+            margin-bottom: 10px;
+            color: #1e40af;
+        }
+
+        .progress-section {
+            margin-top: 40px;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>AI Interview Coach</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="/logout">Logout</a>
+    </nav>
+</header>
+
+<section class="dashboard-container">
+
+    <h2>Welcome, {{ user.full_name }} 👋</h2>
+    <p><strong>Email:</strong> {{ user.email }}</p>
+    <p><strong>Field:</strong> {{ user.field }}</p>
+
+    <div class="stats">
+        <div class="stat-card">
+            <h3>Interviews Completed</h3>
+            <p style="font-size: 24px;">{{ stats.total_interviews }}</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Average Score</h3>
+            <p style="font-size: 24px;">{{ stats.average_score }}%</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Performance Level</h3>
+            <p style="font-size: 20px;">{{ stats.performance_level }}</p>
+        </div>
+    </div>
+
+    <div class="progress-section">
+        <h3>Performance Improvement</h3>
+        <p>{{ stats.improvement_message }}</p>
+    </div>
+
+</section>
+
+</body>
+</html>
